@@ -38,7 +38,7 @@ Telegram-бот для отслеживания изменений цен кри
 
 1. Клонируйте репозиторий
 
-        git clone https://github.com/ваш-username/CryptoPulseBot.git
+        git clone https://github.com/desayt04kago-lgtm/CryptoPulseBot.git
         cd CryptoPulseBot
 
 2. Создайте виртуальное окружение
